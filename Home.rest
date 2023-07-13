@@ -40,9 +40,11 @@ Welcome to the stock-price-prediction wiki!
 
 9. Create the data preprocessing and data science pipelines by running the following
     
-    data preprocessing pipeline: *kedro pipeline create data_preprocessing* 
+    data preprocessing pipeline: 
+    *kedro pipeline create data_preprocessing* 
     
-    data science: *kedro pipeline create data_science*
+    data science: 
+    *kedro pipeline create data_science*
 
 10. Now time to build the dockerfile
     
