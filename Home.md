@@ -14,7 +14,7 @@ Welcome to the stock-price-prediction wiki!
 
 3. Create a new python environment to host the project.
    
-   **conda create -n stock-price-prediction python==3.10.9 -y**
+   *conda create -n stock-price-prediction python==3.10.9 -y*
 
 4. Activate your conda environment
    
