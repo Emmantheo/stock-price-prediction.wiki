@@ -19,20 +19,20 @@ Welcome to the stock-price-prediction wiki!
 4. Activate your conda environment
    
    *conda activate stock-price-prediction*
-`<span id="copy-text"conda activate stock-price-prediction/span>`
-`<button onclick="copyToClipboard()">Copy</button>`
+``<span id="copy-text"<conda activate stock-price-prediction>/span>``
+``<button onclick="copyToClipboard()">Copy</button>``
 
-`<script>`
-`function copyToClipboard() {`
-  `const text = document.getElementById('copy-text').innerText;`
-  `const textarea = document.createElement('textarea');`
-  `textarea.value = text;`
-  `document.body.appendChild(textarea);`
-  `textarea.select();`
-  `document.execCommand('copy');`
-  `document.body.removeChild(textarea);`
-`}`
-`</script>`
+``<script>``
+``function copyToClipboard() {``
+  ``const text = document.getElementById('copy-text').innerText;``
+  ``const textarea = document.createElement('textarea');``
+  ``textarea.value = text;``
+  ``document.body.appendChild(textarea);``
+  ``textarea.select();``
+  ``document.execCommand('copy');``
+  ``document.body.removeChild(textarea);``
+``}``
+``</script>``
 
 
 5. Since this is a kedro project, the first thing you will need to do is install kedro in your environment.
