@@ -60,10 +60,13 @@ Welcome to the stock-price-prediction wiki!
 12. To run the entire project after completing the whole task, run
     
     `kedro run`
+14. To run individual pipelines
+   `kedro run --pipeline data_preprocessing`
+   `kedro run --pipeline data_science`
 
 13. Visualize your pipeline with the following
     
-   `kedro viz`
+    `kedro viz`
 
 
 
