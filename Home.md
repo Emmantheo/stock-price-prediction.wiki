@@ -1,4 +1,4 @@
-Welcome to the stock-price-prediction wiki!
+Welcome to the stock-price-prediction wiki!``
 
 # Running the project for the first time
 
