@@ -62,6 +62,7 @@ Welcome to the stock-price-prediction wiki!
     `kedro run`
 14. To run individual pipelines
 
+
    `kedro run --pipeline data_preprocessing`
 
    `kedro run --pipeline data_science`
