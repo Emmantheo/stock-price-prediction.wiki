@@ -72,7 +72,7 @@ Welcome to the stock-price-prediction wiki!
     `kedro viz`
 
 
-
+#Ensure you refer to the kedro documentation for proper guide on using the framework: [kedro documentation](https://docs.kedro.org/en/stable/index.html)
 
 
 
